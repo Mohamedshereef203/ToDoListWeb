@@ -1,0 +1,19 @@
+﻿@model ToDoListWeb.Models.TodoItem
+
+<h2>Create New To-Do Item</h2>
+
+<form asp-action="Create" enctype="multipart/form-data">
+    <label asp-for="Name">Name</label>
+    <input asp-for="Name" class="form-control" />
+
+    <label asp-for="Description">Description</label>
+    <input asp-for="Description" class="form-control" />
+
+    <label asp-for="Deadline">Deadline</label>
+    <input asp-for="Deadline" type="datetime-local" class="form-control" />
+
+    <label asp-for="UploadedFile">Upload File</label>
+    <input asp-for="UploadedFile" type="file" class="form-control" />
+
+    <button type="submit" class="btn btn-primary mt-3">Create</button>
+</form>
